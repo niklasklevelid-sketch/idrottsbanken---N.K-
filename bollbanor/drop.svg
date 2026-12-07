@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 122" role="img" aria-label="Drop: bollbana i sidovy">
+<title>Drop: bollbana i sidovy</title>
+<rect width="320" height="122" rx="11" fill="#EDF6F1"/>
+<path d="M22 109 H298 M22 105 V112 M109 105 V112 M211 105 V112 M298 105 V112" stroke="#586E72" stroke-width="1.7" fill="none"/>
+<path d="M160 69 V109" stroke="#102D35" stroke-width="3"/>
+<path d="M154 69 H166" stroke="#102D35" stroke-width="2.5"/>
+<path d="M35 49 C94 34 170 28 192 103" stroke="#087A64" stroke-width="3.3" stroke-linecap="round" fill="none"/>
+<polygon points="192.00,103.00 193.42,90.08 183.82,92.89" fill="#087A64"/>
+<circle cx="35" cy="49" r="4" fill="white" stroke="#087A64" stroke-width="2"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 122" role="img" aria-label="Smash: bollbana i sidovy">
+<title>Smash: bollbana i sidovy</title>
+<rect width="320" height="122" rx="11" fill="#EDF6F1"/>
+<path d="M22 109 H298 M22 105 V112 M109 105 V112 M211 105 V112 M298 105 V112" stroke="#586E72" stroke-width="1.7" fill="none"/>
+<path d="M160 69 V109" stroke="#102D35" stroke-width="3"/>
+<path d="M154 69 H166" stroke="#102D35" stroke-width="2.5"/>
+<path d="M58 15 C111 29 181 50 255 104" stroke="#087A64" stroke-width="3.3" stroke-linecap="round" fill="none"/>
+<polygon points="255.00,104.00 248.25,92.89 242.36,100.97" fill="#087A64"/>
+<circle cx="58" cy="15" r="4" fill="white" stroke="#087A64" stroke-width="2"/>
+</svg>

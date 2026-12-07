@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 122" role="img" aria-label="Nätboll: bollbana i sidovy">
+<title>Nätboll: bollbana i sidovy</title>
+<rect width="320" height="122" rx="11" fill="#EDF6F1"/>
+<path d="M22 109 H298 M22 105 V112 M109 105 V112 M211 105 V112 M298 105 V112" stroke="#586E72" stroke-width="1.7" fill="none"/>
+<path d="M160 69 V109" stroke="#102D35" stroke-width="3"/>
+<path d="M154 69 H166" stroke="#102D35" stroke-width="2.5"/>
+<path d="M130 79 C149 40 175 43 184 102" stroke="#087A64" stroke-width="3.3" stroke-linecap="round" fill="none"/>
+<polygon points="184.00,102.00 187.13,89.38 177.25,90.89" fill="#087A64"/>
+<circle cx="130" cy="79" r="4" fill="white" stroke="#087A64" stroke-width="2"/>
+</svg>
